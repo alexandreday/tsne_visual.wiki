@@ -4,3 +4,4 @@
  - [ ] Test on past data sets.
  - [ ] Implement animations from old code.
  - [ ] Test performance vs. sklearn and others 
+ - [ ] Document + small example gallery ...
